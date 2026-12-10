@@ -52,7 +52,7 @@ int main() {
 	}
 
 
-
+	delete[] numbers;
 	delete[] matrix;
 	return 0;
 }
